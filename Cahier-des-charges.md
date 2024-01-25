@@ -7,7 +7,7 @@
 - App Web (Responsive compatible HTML5)
 - Base De Donnée (BDD)
 - Interface de paramétrage (avec LOGS)(Modulable) 
-- Contrainte : PO Imprévisible
+    - Contrainte : PO Imprévisible
 
 ## Fonctionnalité :
 
