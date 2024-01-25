@@ -20,7 +20,7 @@
        
      - Affichage suite du trajet si QR Code initial flasher
 
-------------- Application Guidage -------------
+------------- Application Paramétrage -------------
 
 - Accès sécurisé
 - Gestion des utilisateurs
